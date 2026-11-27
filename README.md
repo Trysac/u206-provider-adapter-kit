@@ -1,7 +1,6 @@
 # provider-adapter-kit
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-provider-adapter-kit)](https://pypi.org/project/trysac-provider-adapter-kit/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-provider-adapter-kit)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u206-provider-adapter-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u206-provider-adapter-kit/actions/workflows/ci.yml)
 
 Uniform text-completion adapters for the Anthropic Messages, Gemini generateContent and OpenAI-compatible chat APIs over an injected HTTP transport, with one error model
@@ -18,10 +17,12 @@ shared error model and a transport that tests can fake.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-provider-adapter-kit
+pip install "git+https://github.com/Trysac/u206-provider-adapter-kit"
 # or
-uv add trysac-provider-adapter-kit
+uv add "git+https://github.com/Trysac/u206-provider-adapter-kit"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
